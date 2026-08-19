@@ -79,4 +79,5 @@
 - 未经许可，不得复制、修改、再发布或用于商业用途。
 
 Copyright © 2026 文识AI项目。All Rights Reserved.
+
 Electron、Chromium、Node.js 和 macOS 等名称及商标归其各自权利人所有；这些名称仅用于说明本项目采用或兼容的技术，不表示任何合作、授权、认证或背书。
